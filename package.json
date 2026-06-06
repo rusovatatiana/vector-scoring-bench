@@ -1,0 +1,13 @@
+{
+  "name": "vector-scoring-bench",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Benchmark cosine scoring over a small vector set and report p95 latency.",
+  "author": "Thijs Kramer",
+  "license": "MIT",
+  "scripts": {
+    "bench": "node --experimental-strip-types src/cli.ts",
+    "test": "node --experimental-strip-types --test tests/*.test.ts"
+  }
+}
